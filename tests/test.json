@@ -1,0 +1,170 @@
+[
+  {
+    "query": "What is the paraventricular hypothalamic nucleus?",
+    "must_have": ["paraventricular nucleus", "hypothalamus", "PVN or PVH", "neuroendocrine", "autonomic"],
+    "nice_to_have": ["stress response", "HPA axis"],
+    "expected_answer": "The paraventricular nucleus (PVN/PVH) is a hypothalamic nucleus integrating neuroendocrine and autonomic control, coordinating stress (HPA axis), fluid balance, and energy homeostasis.",
+    "notes": "Baseline definition + alias (PVN/PVH)."
+  },
+  {
+    "query": "List the major subdivisions of the PVN.",
+    "must_have": ["magnocellular", "parvocellular"],
+    "nice_to_have": ["medial", "lateral", "posterior", "autonomic parvocellular"],
+    "expected_answer": "Two main classes: magnocellular (oxytocin/vasopressin → posterior pituitary) and parvocellular (CRH/TRH → median eminence; preautonomic → brainstem/spinal cord).",
+    "notes": "Checks structure knowledge."
+  },
+  {
+    "query": "Which PVN neurons project to the posterior pituitary and what do they release?",
+    "must_have": ["magnocellular", "oxytocin", "vasopressin", "posterior pituitary", "neurohypophysis"],
+    "nice_to_have": ["supraoptic nucleus as comparator"],
+    "expected_answer": "Magnocellular PVN neurons project to the posterior pituitary and release oxytocin and vasopressin.",
+    "notes": "Simple fact; requires correct pathway."
+  },
+  {
+    "query": "Summarize how the PVN activates the HPA axis during stress.",
+    "must_have": ["CRH", "median eminence", "anterior pituitary", "ACTH", "adrenal cortex", "cortisol or corticosterone"],
+    "nice_to_have": ["negative feedback", "glucocorticoid receptors"],
+    "expected_answer": "PVN parvocellular neurons secrete CRH at the median eminence → anterior pituitary releases ACTH → adrenal cortex releases cortisol; cortisol feeds back to inhibit PVN/hippocampus/pituitary.",
+    "notes": "Multi-step causal chain."
+  },
+  {
+    "query": "Does the PVN produce dopamine?",
+    "must_have": ["primarily no", "dopamine mainly arcuate or tuberoinfundibular"],
+    "nice_to_have": ["PVN catecholaminergic inputs, not primary source"],
+    "expected_answer": "No; dopamine is mainly from arcuate/tuberoinfundibular neurons. The PVN receives catecholaminergic inputs but isn’t the primary source of hypothalamic dopamine.",
+    "notes": "Negation/disambiguation."
+  },
+  {
+    "query": "PVN vs. supraoptic nucleus—what’s the key difference?",
+    "must_have": ["both magnocellular", "posterior pituitary", "PVN also parvocellular"],
+    "nice_to_have": ["autonomic projections", "CRH/TRH"],
+    "expected_answer": "Both PVN and SON have magnocellular oxytocin/vasopressin neurons; the PVN uniquely also contains parvocellular neurons that regulate the HPA axis and project to autonomic targets.",
+    "notes": "Contrastive reasoning."
+  },
+  {
+    "query": "Name the main hormones produced by PVN neurons.",
+    "must_have": ["oxytocin", "vasopressin", "CRH", "TRH"],
+    "nice_to_have": ["somatostatin (subset)", "AVP as synonym", "others rare/contextual"],
+    "expected_answer": "Core: oxytocin, vasopressin (AVP) in magnocellular cells; CRH and TRH in parvocellular neuroendocrine cells.",
+    "notes": "Terminology normalization (AVP)."
+  },
+  {
+    "query": "List two major PVN efferent targets outside the pituitary.",
+    "must_have": ["nucleus tractus solitarius", "rostral ventrolateral medulla", "spinal cord intermediolateral cell column"],
+    "nice_to_have": ["dorsal motor nucleus of vagus"],
+    "expected_answer": "Preautonomic parvocellular PVN neurons project to NTS, RVLM, and spinal IML (sympathetic preganglionic).",
+    "notes": "Anatomical outputs; multiple correct possibilities."
+  },
+  {
+    "query": "What inputs does the PVN receive that help regulate energy balance?",
+    "must_have": ["arcuate nucleus", "NPY/AgRP", "POMC"],
+    "nice_to_have": ["leptin signaling", "brainstem inputs"],
+    "expected_answer": "PVN integrates signals from arcuate NPY/AgRP (orexigenic) and POMC (anorexigenic) neurons, among other brainstem inputs, to regulate energy balance.",
+    "notes": "Functional connectivity."
+  },
+  {
+    "query": "Is PVN called ‘PVH’ in the mouse literature?",
+    "must_have": ["yes", "PVH label", "synonym with PVN"],
+    "nice_to_have": ["Allen Brain Atlas note"],
+    "expected_answer": "Yes. In mouse atlases it’s commonly labeled PVH; PVN and PVH refer to the same nucleus.",
+    "notes": "Alias/synonym mapping."
+  },
+  {
+    "query": "Extract: all PVN-related synonyms and acronyms mentioned in the corpus.",
+    "must_have": ["PVN", "PVH", "paraventricular nucleus", "paraventricular hypothalamic nucleus"],
+    "nice_to_have": ["Pa (rodent atlas abbreviation)"],
+    "expected_answer": "PVN; PVH; paraventricular nucleus; paraventricular hypothalamic nucleus; (sometimes ‘Pa’ in rodent atlases).",
+    "notes": "Named-entity normalization."
+  },
+  {
+    "query": "Which PVN neurons influence blood pressure, and by what pathway?",
+    "must_have": ["preautonomic parvocellular", "spinal cord IML or RVLM/NTS", "sympathetic outflow"],
+    "nice_to_have": ["vasopressin also affects BP via kidney/vasoconstriction"],
+    "expected_answer": "Preautonomic parvocellular PVN neurons project to brainstem and spinal IML to drive sympathetic outflow, influencing heart rate and blood pressure.",
+    "notes": "Mechanistic pathway."
+  },
+  {
+    "query": "Where is the PVN located relative to the third ventricle?",
+    "must_have": ["adjacent", "dorsal or periventricular", "hypothalamus"],
+    "nice_to_have": ["anteromedial hypothalamus"],
+    "expected_answer": "It lies bilaterally in the anterior hypothalamus, adjacent to the wall of the third ventricle.",
+    "notes": "Anatomical localization."
+  },
+  {
+    "query": "Give a one-paragraph summary: PVN and lactation.",
+    "must_have": ["oxytocin", "milk ejection", "posterior pituitary"],
+    "nice_to_have": ["sensory suckling reflex", "magnocellular"],
+    "expected_answer": "PVN magnocellular oxytocin neurons project to the posterior pituitary; suckling triggers pulsatile oxytocin release that drives milk ejection.",
+    "notes": "Domain summary."
+  },
+  {
+    "query": "True or false: PVN CRH neurons directly innervate the posterior pituitary.",
+    "must_have": ["false", "median eminence", "anterior pituitary"],
+    "nice_to_have": ["hypophyseal portal system"],
+    "expected_answer": "False. CRH neurons release into the median eminence to act on the anterior pituitary via the portal system.",
+    "notes": "Fact check/negation."
+  },
+  {
+    "query": "Table: PVN cell class → peptide → primary target",
+    "must_have": ["magnocellular→oxytocin/vasopressin→posterior pituitary", "parvocellular neuroendocrine→CRH/TRH→median eminence", "parvocellular preautonomic→brainstem/spinal cord"],
+    "nice_to_have": ["AVP synonym", "IML"],
+    "expected_answer": "3-row table mapping classes, peptides, targets as above.",
+    "notes": "Structured extraction."
+  },
+  {
+    "query": "Which receptors mediate negative feedback of glucocorticoids onto PVN stress output?",
+    "must_have": ["glucocorticoid receptor (GR)"],
+    "nice_to_have": ["mineralocorticoid receptor (MR) context", "indirect hippocampal feedback"],
+    "expected_answer": "Glucocorticoid receptors (GR) in PVN and upstream regions mediate negative feedback on CRH neurons.",
+    "notes": "Physiology detail."
+  },
+  {
+    "query": "Name one PVN neuropeptide involved in thyroid axis regulation.",
+    "must_have": ["TRH"],
+    "nice_to_have": ["thyroid-stimulating hormone/TSH"],
+    "expected_answer": "TRH from PVN parvocellular neurons stimulates pituitary TSH release.",
+    "notes": "Axis coverage beyond HPA."
+  },
+  {
+    "query": "Provide citations for the claim that PVN magnocellular neurons release oxytocin and vasopressin into the posterior pituitary.",
+    "must_have": ["return at least 2 primary/authoritative sources from corpus"],
+    "nice_to_have": ["year", "title"],
+    "expected_answer": "Answer should list 2+ in-corpus sources with titles/years/links supporting the statement.",
+    "notes": "Citation grounding from your vector store."
+  },
+  {
+    "query": "Disambiguate: Is the PVN the same as the ‘paraventricular thalamic nucleus’?",
+    "must_have": ["no", "different structure", "thalamus vs hypothalamus"],
+    "nice_to_have": ["abbreviation confusion (PVT)"],
+    "expected_answer": "No. The paraventricular thalamic nucleus (PVT) is in the thalamus; the PVN/PVH is in the hypothalamus.",
+    "notes": "Hard disambiguation edge case."
+  },
+  {
+    "query": "Which PVN output is most directly involved in water homeostasis?",
+    "must_have": ["vasopressin", "antidiuretic hormone", "posterior pituitary"],
+    "nice_to_have": ["kidney collecting ducts"],
+    "expected_answer": "Magnocellular vasopressin (ADH) neurons projecting to the posterior pituitary regulate renal water reabsorption.",
+    "notes": "Function pinpoint."
+  },
+  {
+    "query": "Name two brainstem nuclei that send inputs to the PVN about visceral state.",
+    "must_have": ["nucleus tractus solitarius", "ventrolateral medulla or A1/A2 catecholamine groups"],
+    "nice_to_have": ["parabrachial nucleus"],
+    "expected_answer": "NTS and ventrolateral medulla (including A1/A2 catecholaminergic groups) project to PVN.",
+    "notes": "Afferents; multiple possible."
+  },
+  {
+    "query": "Short answer: What does ‘preautonomic parvocellular PVN’ mean?",
+    "must_have": ["parvocellular", "autonomic targets", "brainstem/spinal cord"],
+    "nice_to_have": ["sympathetic/parasympathetic"],
+    "expected_answer": "A subset of small (parvocellular) PVN neurons that project to autonomic centers in brainstem and spinal cord to control sympathetic/parasympathetic outflow.",
+    "notes": "Terminology precision."
+  },
+  {
+    "query": "Energy balance: how does leptin signaling reach the PVN?",
+    "must_have": ["arcuate nucleus relay", "POMC/AgRP to PVN"],
+    "nice_to_have": ["PVN leptin receptors (limited/controversial)"],
+    "expected_answer": "Leptin acts strongly on arcuate POMC and AgRP neurons, which then project to PVN to modulate catabolic/anabolic output.",
+    "notes": "Chain of inference + nuance."
+  }
+]
