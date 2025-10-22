@@ -1,0 +1,36 @@
+{
+  "name": "brain-research-rag",
+  "version": "1.0.0",
+  "description": "RAG system for brain research papers using Mastra.ai",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "ingest": "tsx src/scripts/ingest.ts",
+    "query": "tsx src/scripts/query.ts",
+    "setup-db": "tsx src/scripts/setup-db.ts",
+    "health-check": "tsx src/scripts/health-check.ts",
+    "clear-db": "tsx src/scripts/clear-db.ts",
+    "test-ingest": "tsx src/scripts/test-ingest.ts",
+    "test": "tsx tests/rag.test.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "latest",
+    "@mastra/core": "latest",
+    "@mastra/pg": "latest",
+    "@mastra/rag": "latest",
+    "ai": "latest",
+    "dotenv": "^16.4.5",
+    "ollama-ai-provider": "^1.2.0",
+    "pg": "^8.11.3",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/pg": "^8.11.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.5.3"
+  },
+  "private": true
+}
